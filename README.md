@@ -11,10 +11,10 @@ To write a program to predict daily temperature , PM2.5 pollution level and Ener
 2. Anaconda – Python 3.7 Installation / Jupyter notebook
 
 ## Algorithm
-1. 
-2. 
-3. 
-4. 
+1.Load the weather dataset using pandas.
+2.Preprocess the data by handling missing values and sorting by time.
+3.Select features and create lag variables for temperature and PM2.5.
+4.Train Random Forest models to predict temperature and PM2.5 and save the mode
 
 ## Program:
 ```
